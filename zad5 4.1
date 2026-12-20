@@ -1,0 +1,17 @@
+def oblicz_bmi(waga, wzrost):
+    bmi = waga / (wzrost * wzrost)
+    if bmi < 18.5:
+        print("niedowaga")
+    elif bmi < 25:
+        print("pożądana masa ciała")
+    elif bmi < 30:
+        print("nadwaga")
+    elif bmi < 35:
+        print("otyłość I stopnia")
+    elif bmi < 40:
+        print("otyłość II stopnia")
+    else:
+        print("otyłość III stopnia")
+    return bmi
+
+print(oblicz_bmi(70, 1.75))
