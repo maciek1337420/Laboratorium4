@@ -1,0 +1,16 @@
+//temperatura.py
+def c_to_f(celsius):
+    return celsius * 9 / 5 + 32
+
+def f_to_c(fahrenheit):
+    return (fahrenheit - 32) * 5 / 9
+
+def ctok(celsius):
+    return celsius + 273.15
+
+//pogoda.py
+import temperatura
+
+print(temperatura.c_to_f(21))
+print(temperatura.f_to_c(89))
+print(temperatura.ctok(35))
