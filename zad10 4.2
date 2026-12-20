@@ -1,0 +1,20 @@
+import random
+import math
+
+a = int(input("Podaj początek przedziału: "))
+b = int(input("Podaj koniec przedziału: "))
+
+lista = []
+for i in range(10):
+    lista.append(random.randint(a, b))
+
+krotka = tuple(lista)
+print(krotka)
+
+iloczyn = 1
+for x in krotka:
+    iloczyn = iloczyn * x
+
+srednia_geo = math.pow(iloczyn, 1 / len(krotka))
+print(srednia_geo)
+```[cite: 4, 5, 6, 10, 11, 12]
