@@ -1,0 +1,13 @@
+import datetime
+
+ostatnie_lab = datetime.date(2024, 11, 20)
+kolokwium = datetime.date(2024, 12, 17)
+dzis = datetime.date.today()
+
+dni_od_lab = (dzis - ostatnie_lab).days
+dni_do_kolokwium = (kolokwium - dzis).days
+
+print("Ostatnie lab:", ostatnie_lab.strftime("%d %B %Y"))
+print("Upłynęło dni:", dni_od_lab)
+print("Kolokwium:", kolokwium.strftime("%d %B %Y"))
+print("Pozostało dni:", dni_do_kolokwium)
